@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router";
-import { VaultaLogo } from "../components/VaultaLogo";
+import { KeevoraLogo } from "../components/KeevoraLogo";
 import { ArrowLeft, Lock, Mail, CheckCircle, AlertCircle } from "lucide-react";
 
 export function ForgotPassword() {
@@ -118,7 +118,7 @@ export function ForgotPassword() {
         {/* Logo */}
         <div className="text-center mb-8">
           <div className="flex justify-center mb-4">
-            <VaultaLogo size="lg" />
+            <KeevoraLogo size="lg" />
           </div>
           <div className="w-14 h-14 rounded-2xl bg-[#D4A853]/10 border border-[#D4A853]/20 flex items-center justify-center mx-auto mb-4">
             <Lock size={24} className="text-[#D4A853]" />

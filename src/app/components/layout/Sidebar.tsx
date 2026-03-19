@@ -14,7 +14,7 @@ import {
   Crown,
   LogOut,
 } from "lucide-react";
-import { VaultaLogo } from "../../../components/VaultaLogo";
+import { KeevoraLogo } from "../../../components/KeevoraLogo";
 import { useAuth } from '@/app/providers/AuthProvider';
 
 const navItems = [
@@ -80,7 +80,7 @@ export function Sidebar({ mobile, onClose }: SidebarProps) {
     <aside className="flex flex-col h-full bg-[#0D1220] border-r border-white/8 w-64">
       {/* Logo */}
       <div className="flex items-center justify-between px-5 py-5 border-b border-white/8">
-        <VaultaLogo size="sm" />
+        <KeevoraLogo size="sm" />
         {mobile && (
           <button
             onClick={onClose}

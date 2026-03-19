@@ -90,4 +90,3 @@ export const router = createBrowserRouter([
     errorElement: <ErrorBoundary />,
   },
 ]);
-

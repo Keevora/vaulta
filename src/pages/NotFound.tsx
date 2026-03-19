@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router";
-import { VaultaLogo } from "../components/VaultaLogo";
+import { KeevoraLogo } from "../components/KeevoraLogo";
 import { Home, ArrowLeft } from "lucide-react";
 
 export function NotFound() {
@@ -11,7 +11,7 @@ export function NotFound() {
       style={{ fontFamily: "'Inter', sans-serif" }}
     >
       <div className="mb-8">
-        <VaultaLogo size="lg" />
+        <KeevoraLogo size="lg" />
       </div>
       <p className="text-[#D4A853] text-xs uppercase tracking-widest mb-3" style={{ fontWeight: 600 }}>
         404

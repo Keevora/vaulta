@@ -2,7 +2,7 @@
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { Eye, EyeOff, Shield, CheckCircle, ArrowRight } from "lucide-react";
-import { VaultaLogo } from "../components/VaultaLogo";
+import { KeevoraLogo } from "../components/KeevoraLogo";
 import { supabase } from "../services/supabase";
 import { simpleHash } from "../utils/crypto";
 
@@ -135,7 +135,7 @@ export function Signup() {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <div className="flex justify-center mb-4">
-            <VaultaLogo size="lg" />
+            <KeevoraLogo size="lg" />
           </div>
           <h1
             className="text-white mb-2"

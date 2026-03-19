@@ -7,7 +7,7 @@
 ### 1. Clone & Install
 ```bash
 git clone <repo>
-cd Webappkeevora-main
+cd Webappvaulta-main
 npm install
 ```
 

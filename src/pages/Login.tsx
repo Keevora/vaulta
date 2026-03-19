@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router";
 import { Eye, EyeOff, Shield, ArrowRight, Fingerprint } from "lucide-react";
-import { VaultaLogo } from "../components/VaultaLogo";
+import { KeevoraLogo } from "../components/KeevoraLogo";
 import { supabase } from "../services/supabase";
 
 export function Login() {
@@ -58,7 +58,7 @@ export function Login() {
         {/* Logo */}
         <div className="text-center mb-8">
           <div className="flex justify-center mb-4">
-            <VaultaLogo size="lg" />
+            <KeevoraLogo size="lg" />
           </div>
           <h1
             className="text-white mb-2"

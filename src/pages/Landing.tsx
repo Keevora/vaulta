@@ -11,7 +11,7 @@ import {
   Star,
   Globe,
 } from "lucide-react";
-import { VaultaLogo } from "../components/VaultaLogo";
+import { KeevoraLogo } from "../components/KeevoraLogo";
 
 const HERO_IMAGE = "https://images.unsplash.com/photo-1639503547276-90230c4a4198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwc2VjdXJpdHklMjB2YXVsdCUyMHRlY2hub2xvZ3klMjBkYXJrfGVufDF8fHx8MTc3MjgzNzQzMXww&ixlib=rb-4.1.0&q=80&w=1080";
 const FAMILY_IMAGE = "https://images.unsplash.com/photo-1714124731489-7eb16af0ac91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxuaWdlcmlhJTIwZmFtaWx5JTIwbGVnYWN5JTIwaGVyaXRhZ2V8ZW58MXx8fHwxNzcyODM3NDMxfDA&ixlib=rb-4.1.0&q=80&w=1080";
@@ -135,7 +135,7 @@ export function Landing() {
       {/* Nav */}
       <nav className="sticky top-0 z-50 border-b border-white/8 bg-[#0B0F1A]/90 backdrop-blur-md">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <VaultaLogo size="md" />
+              <KeevoraLogo size="md" />
           <div className="hidden md:flex items-center gap-8">
             {["Features", "Security", "Pricing", "About"].map((item) => (
               <a
@@ -519,7 +519,7 @@ Built For Web3 Safety
       {/* Footer */}
       <footer className="border-t border-white/8 py-10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <VaultaLogo size="sm" />
+          <KeevoraLogo size="sm" />
           <p className="text-sm text-white/30">
             © 2026 Keevora Technologies Ltd. Data Protection Compliant.
           </p>

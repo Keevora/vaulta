@@ -3,7 +3,7 @@ interface KeevoraLogoProps {
   variant?: "full" | "icon";
 }
 
-export function VaultaLogo({ size = "md", variant = "full" }: KeevoraLogoProps) {
+export function KeevoraLogo({ size = "md", variant = "full" }: KeevoraLogoProps) {
   const iconSizes = { sm: 28, md: 36, lg: 48 };
   const s = iconSizes[size];
 

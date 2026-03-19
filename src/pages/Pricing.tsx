@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router";
 import { CheckCircle, ArrowLeft, Zap, Crown, Building2 } from "lucide-react";
-import { VaultaLogo } from "../components/VaultaLogo"; // VaultaLogo component displays Keevora branding
+import { KeevoraLogo } from "../components/KeevoraLogo";
 
 const plans = [
   {
@@ -124,7 +124,7 @@ export function Pricing() {
             >
               <ArrowLeft size={18} />
             </button>
-            <VaultaLogo size="sm" />
+            <KeevoraLogo size="sm" />
           </div>
           <div className="flex gap-3">
             <button
