@@ -256,7 +256,7 @@ function NotificationsTab() {
       group: "Security & Updates",
       items: [
         { key: "securityAlerts" as const, label: "Security Alerts", desc: "Login attempts, vault access from new devices" },
-        { key: "productUpdates" as const, label: "Product Updates", desc: "New features and Vaulta announcements" },
+        { key: "productUpdates" as const, label: "Product Updates", desc: "New features and Keevora announcements" },
       ],
     },
   ];

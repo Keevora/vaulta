@@ -15,7 +15,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     // Load theme from localStorage
-    const stored = localStorage.getItem('vaulta-theme') as Theme | null;
+    const stored = localStorage.getItem('keevora-theme') as Theme | null;
     if (stored) {
       setThemeState(stored);
     }
@@ -24,7 +24,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     // Apply theme to document
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('vaulta-theme', theme);
+    localStorage.setItem('keevora-theme', theme);
   }, [theme]);
 
   const setTheme = (newTheme: Theme) => {
