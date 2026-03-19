@@ -1,15 +1,15 @@
-interface VaultaLogoProps {
+interface KeevoraLogoProps {
   size?: "sm" | "md" | "lg";
   variant?: "full" | "icon";
 }
 
-export function VaultaLogo({ size = "md", variant = "full" }: VaultaLogoProps) {
+export function VaultaLogo({ size = "md", variant = "full" }: KeevoraLogoProps) {
   const iconSizes = { sm: 28, md: 36, lg: 48 };
   const s = iconSizes[size];
 
   return (
     <div className="flex items-center gap-2.5">
-      {/* Shield Icon */}
+      {/* Keevora Shield Icon with Keyhole and Circuit Lines */}
       <svg
         width={s}
         height={s}
@@ -17,38 +17,36 @@ export function VaultaLogo({ size = "md", variant = "full" }: VaultaLogoProps) {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
+        {/* Main Shield */}
         <path
           d="M20 2L4 8V20C4 30.5 11 40.1 20 42C29 40.1 36 30.5 36 20V8L20 2Z"
-          fill="url(#vaultaGrad)"
+          fill="url(#keevoraGrad)"
         />
         <path
           d="M20 2L4 8V20C4 30.5 11 40.1 20 42C29 40.1 36 30.5 36 20V8L20 2Z"
-          stroke="url(#vaultaGrad2)"
+          stroke="url(#keevoraGrad2)"
           strokeWidth="1.5"
           fill="none"
         />
-        {/* Lock body */}
-        <rect x="13" y="20" width="14" height="11" rx="2" fill="white" fillOpacity="0.9" />
-        {/* Lock shackle */}
-        <path
-          d="M15.5 20V17C15.5 14.5 17 13 20 13C23 13 24.5 14.5 24.5 17V20"
-          stroke="white"
-          strokeWidth="2"
-          strokeLinecap="round"
-          fill="none"
-          fillOpacity="0.9"
-        />
-        {/* Keyhole */}
-        <circle cx="20" cy="25" r="1.5" fill="#D4A853" />
-        <rect x="19.25" y="25" width="1.5" height="3" rx="0.75" fill="#D4A853" />
+        {/* Keyhole circle */}
+        <circle cx="20" cy="22" r="4" fill="white" fillOpacity="0.15" stroke="white" strokeWidth="0.5" />
+        <circle cx="20" cy="22" r="2.2" fill="white" />
+        {/* Keyhole stem */}
+        <rect x="19.2" y="23.5" width="1.6" height="4.5" rx="0.8" fill="white" />
+        {/* Circuit lines - left */}
+        <line x1="8" y1="14" x2="13" y2="14" stroke="url(#keevoraGrad2)" strokeWidth="1" opacity="0.6" />
+        <circle cx="13" cy="14" r="0.8" fill="white" opacity="0.8" />
+        {/* Circuit lines - right */}
+        <line x1="27" y1="14" x2="32" y2="14" stroke="url(#keevoraGrad2)" strokeWidth="1" opacity="0.6" />
+        <circle cx="27" cy="14" r="0.8" fill="white" opacity="0.8" />
         <defs>
-          <linearGradient id="vaultaGrad" x1="4" y1="2" x2="36" y2="42" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#D4A853" />
-            <stop offset="1" stopColor="#B8843A" />
+          <linearGradient id="keevoraGrad" x1="4" y1="2" x2="36" y2="42" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#0A1F44" />
+            <stop offset="1" stopColor="#3AB0A2" />
           </linearGradient>
-          <linearGradient id="vaultaGrad2" x1="4" y1="2" x2="36" y2="42" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#E8C070" />
-            <stop offset="1" stopColor="#D4A853" />
+          <linearGradient id="keevoraGrad2" x1="4" y1="2" x2="36" y2="42" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#3AB0A2" />
+            <stop offset="1" stopColor="#0A1F44" />
           </linearGradient>
         </defs>
       </svg>
@@ -56,13 +54,13 @@ export function VaultaLogo({ size = "md", variant = "full" }: VaultaLogoProps) {
         <span
           className="text-white"
           style={{
-            fontFamily: "'Playfair Display', serif",
-            fontWeight: 600,
+            fontFamily: "'Inter', sans-serif",
+            fontWeight: 700,
             fontSize: size === "sm" ? "18px" : size === "md" ? "22px" : "28px",
             letterSpacing: "0.02em",
           }}
         >
-          Vaulta
+          Keevora
         </span>
       )}
     </div>

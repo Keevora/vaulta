@@ -1,6 +1,6 @@
-# Vaulta Supabase Setup Guide
+# Keevora Supabase Setup Guide
 
-This guide walks you through setting up Supabase for your Vaulta application.
+This guide walks you through setting up Supabase for your Keevora application.
 
 ## Prerequisites
 
@@ -31,7 +31,7 @@ supabase --version
 1. Go to https://supabase.com/dashboard
 2. Click "New Project"
 3. Fill in details:
-   - **Name**: `vaulta` (or your preferred name)
+   - **Name**: `keevora` (or your preferred name)
    - **Database Password**: Create a strong password (save this!)
    - **Region**: Choose closest to your users
 4. Click "Create new project"
@@ -155,6 +155,6 @@ Run `npm install` to ensure all dependencies are installed.
 ## Support
 
 - Supabase Docs: https://supabase.com/docs
-- Vaulta Docs: Add your documentation link here
+- Keevora Docs: Add your documentation link here
 </parameter>
 </create_file>

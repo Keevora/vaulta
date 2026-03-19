@@ -15,7 +15,7 @@ import {
   LogOut,
 } from "lucide-react";
 import { VaultaLogo } from "../../../components/VaultaLogo";
-import { useAuth } from "../../providers/AuthProvider";
+import { useAuth } from '@/app/providers/AuthProvider';
 
 const navItems = [
   {

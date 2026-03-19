@@ -1,4 +1,4 @@
-# Vaulta - Digital Legacy Vault
+# Keevora - Keep What Matters. Forever.
 
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://vitejs.dev/guide/)
 
@@ -7,7 +7,7 @@
 ### 1. Clone & Install
 ```bash
 git clone <repo>
-cd Webappvaulta-main
+cd Webappkeevora-main
 npm install
 ```
 

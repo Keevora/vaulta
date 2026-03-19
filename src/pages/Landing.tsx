@@ -96,7 +96,7 @@ const plans = [
       "Custom trigger workflows",
       "Dedicated relationship manager",
       "SLA guarantee",
-      "NDPR compliance reports",
+"Web3 Safety Reports"
     ],
     cta: "Contact Sales",
     highlighted: false,
@@ -107,7 +107,7 @@ const testimonials = [
   {
     name: "Funmilayo Adeyinka",
     role: "Entrepreneur, Abuja",
-    text: "I lost my uncle's crypto because nobody knew his seed phrases. Vaulta ensures my family will never face that pain.",
+    text: "I lost my uncle's crypto because nobody knew his seed phrases. Keevora ensures my family will never face that pain.",
     rating: 5,
   },
   {
@@ -119,7 +119,7 @@ const testimonials = [
   {
     name: "Amaka Eze",
     role: "Lawyer, Port Harcourt",
-    text: "I recommend Vaulta to all my estate planning clients. The legal document vault is exactly what was missing in the legal niche.",
+    text: "I recommend Keevora to all my estate planning clients. The legal document vault is exactly what was missing in the legal niche.",
     rating: 5,
   },
 ];
@@ -187,7 +187,7 @@ export function Landing() {
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#D4A853]/30 bg-[#D4A853]/8 mb-6">
               <Globe size={13} className="text-[#D4A853]" />
               <span className="text-xs text-[#D4A853]" style={{ fontWeight: 500 }}>
-                Built for Nigeria · NDPR Compliant
+Built For Web3 Safety
               </span>
             </div>
 
@@ -208,7 +208,7 @@ export function Landing() {
               className="text-white/60 mb-10 mx-auto"
               style={{ fontSize: "1.125rem", lineHeight: 1.75, maxWidth: "560px" }}
             >
-              Vaulta protects your digital accounts, crypto wallets, and legal documents — then
+              Keevora protects your digital accounts, crypto wallets, and legal documents — then
               releases them to the right people at the right time. Your family deserves to inherit
               everything you've built without a loss to the decentralized system.
             </p>
@@ -281,7 +281,7 @@ export function Landing() {
               fontWeight: 600,
             }}
           >
-            Vaulta is Everything You Need to Protect Your Legacy
+            Keevora is Everything You Need to Protect Your Legacy
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -521,7 +521,7 @@ export function Landing() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <VaultaLogo size="sm" />
           <p className="text-sm text-white/30">
-            © 2026 Vaulta Technologies Ltd. Data Protection Compliant.
+            © 2026 Keevora Technologies Ltd. Data Protection Compliant.
           </p>
           <div className="flex items-center gap-6">
             {["Privacy", "Terms", "Security"].map((l) => (

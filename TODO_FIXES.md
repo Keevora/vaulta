@@ -1,4 +1,4 @@
-# Vaulta - Fixes TODO List
+# Keevora - Fixes TODO List
 
 ## Phase 1: Core Type Fixes
 - [ ] 1. Fix AppProvider.tsx - Add user to AppContextType, fix camelCase vs snake_case

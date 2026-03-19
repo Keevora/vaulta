@@ -1,4 +1,4 @@
-# Vaulta Beta Preparation - Step-by-Step Action Plan
+# Keevora Beta Preparation - Step-by-Step Action Plan
 
 **Priority: Fix critical issues first → Test → Deploy**
 

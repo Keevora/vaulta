@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router";
 import { CheckCircle, ArrowLeft, Zap, Crown, Building2 } from "lucide-react";
-import { VaultaLogo } from "../components/VaultaLogo";
+import { VaultaLogo } from "../components/VaultaLogo"; // VaultaLogo component displays Keevora branding
 
 const plans = [
   {
@@ -72,8 +72,9 @@ const plans = [
       { text: "Custom trigger workflows", included: true },
       { text: "Dedicated relationship manager", included: true },
       { text: "99.9% SLA guarantee", included: true },
-      { text: "NDPR compliance reports", included: true },
+{ text: "Web3 Safety Reports", included: true },
       { text: "Legal executor portal", included: true },
+
       { text: "White-label option", included: true },
       { text: "Custom integrations", included: true },
     ],
@@ -84,8 +85,8 @@ const plans = [
 
 const faqs = [
   {
-    q: "Is my data safe with Vaulta?",
-    a: "Yes. All data is encrypted client-side using AES-256 before it's stored. Not even Vaulta can read your vault contents.",
+    q: "Is my data safe with Keevora?",
+    a: "Yes. All data is encrypted client-side using AES-256 before it's stored. Not even Keevora can read your vault contents.",
   },
   {
     q: "What happens if a trusted contact is unavailable?",
@@ -96,8 +97,8 @@ const faqs = [
     a: "Yes. You can cancel your Premium or Enterprise subscription at any time. Your data remains accessible on the Free plan.",
   },
   {
-    q: "Is Vaulta compliant with Nigerian law?",
-    a: "Vaulta is designed with NDPR (Nigeria Data Protection Regulation) compliance in mind. We recommend consulting a lawyer for specific estate planning needs.",
+q: "Is Keevora compliant with data protection laws?",
+a: "Keevora follows global data protection standards. Consult legal experts for estate planning.",
   },
   {
     q: "What if I forget to check in?",
@@ -342,7 +343,7 @@ export function Pricing() {
       {/* Footer */}
       <footer className="border-t border-white/8 py-8">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 text-center">
-          <p className="text-sm text-white/25">© 2026 Vaulta Technologies Ltd. Lagos, Nigeria.</p>
+© 2026 Keevora Technologies Ltd. All rights reserved.
         </div>
       </footer>
     </div>

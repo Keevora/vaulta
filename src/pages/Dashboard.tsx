@@ -22,8 +22,9 @@ const activityLog = [
   { action: "Document uploaded", detail: "Life Insurance Policy added", time: "1d ago", type: "info" },
   { action: "Check-in reminder sent", detail: "SMS sent to +234 801 234 5678", time: "3d ago", type: "warning" },
   { action: "Account added", detail: "GTBank Online Banking secured", time: "5d ago", type: "success" },
-  { action: "Vault accessed", detail: "Login from Lagos, Nigeria", time: "1w ago", type: "info" },
-];
+{ action: "Vault accessed", detail: "Login from Web3 Network", time: "1w ago", type: "info" }
+ ];
+
 
 export function Dashboard() {
   const navigate = useNavigate();

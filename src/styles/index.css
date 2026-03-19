@@ -2,7 +2,7 @@
 @import './tailwind.css';
 @import './theme.css';
 
-/* Vaulta global overrides */
+/* Keevora global overrides */
 input[type='range'] {
   -webkit-appearance: none;
   appearance: none;

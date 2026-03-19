@@ -1,6 +1,6 @@
 -- =====================================================
--- VAULTA DATABASE SCHEMA
--- Supabase SQL for Vaulta Digital Vault Application
+-- KEEVORA DATABASE SCHEMA
+-- Supabase SQL for Keevora Digital Vault Application
 -- =====================================================
 
 -- Enable UUID extension

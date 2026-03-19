@@ -19,11 +19,11 @@ interface EmailTemplate {
 
 const getEmailTemplate = (type: EmailType, data: Record<string, string>): EmailTemplate => {
   const baseUrl = import.meta.env.VITE_APP_URL || 'http://localhost:5173';
-  const companyName = 'Vaulta';
+  const companyName = 'Keevora';
 
   const templates: Record<EmailType, EmailTemplate> = {
     verification: {
-      subject: 'Verify your Vaulta account',
+      subject: 'Verify your Keevora account',
       html: `
         <!DOCTYPE html>
         <html>
@@ -78,7 +78,7 @@ const getEmailTemplate = (type: EmailType, data: Record<string, string>): EmailT
     },
 
     welcome: {
-      subject: 'Welcome to Vaulta - Your Digital Vault is Ready',
+      subject: 'Welcome to Keevora - Your Digital Vault is Ready',
       html: `
         <!DOCTYPE html>
         <html>
@@ -124,7 +124,7 @@ const getEmailTemplate = (type: EmailType, data: Record<string, string>): EmailT
     },
 
     password_reset: {
-      subject: 'Reset your Vaulta password',
+      subject: 'Reset your Keevora password',
       html: `
         <!DOCTYPE html>
         <html>
@@ -170,7 +170,7 @@ const getEmailTemplate = (type: EmailType, data: Record<string, string>): EmailT
     },
 
     checkin_reminder: {
-      subject: 'Vaulta Check-in Reminder - Keep Your Vault Active',
+      subject: 'Keevora Check-in Reminder - Keep Your Vault Active',
       html: `
         <!DOCTYPE html>
         <html>
@@ -216,7 +216,7 @@ const getEmailTemplate = (type: EmailType, data: Record<string, string>): EmailT
     },
 
     beneficiary_notification: {
-      subject: 'You have been added as a beneficiary on Vaulta',
+      subject: 'You have been added as a beneficiary on Keevora',
       html: `
         <!DOCTYPE html>
         <html>
@@ -238,7 +238,7 @@ const getEmailTemplate = (type: EmailType, data: Record<string, string>): EmailT
                     <td style="padding: 20px 40px;">
                       <h2 style="color: #ffffff; margin: 0 0 16px; font-size: 20px;">You've been named as a beneficiary</h2>
                       <p style="color: rgba(255,255,255,0.5); margin: 0 0 16px; line-height: 1.6;">
-                        ${data.ownerName} has added you as a beneficiary on Vaulta. This means they've designated you to receive access to their digital assets in the future.
+                        ${data.ownerName} has added you as a beneficiary on Keevora. This means they've designated you to receive access to their digital assets in the future.
                       </p>
                       <a href="${baseUrl}/login" style="display: inline-block; background-color: #D4A853; color: #0B0F1A; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-weight: 600;">
                         Learn More
@@ -283,7 +283,7 @@ export const sendEmail = async (
 
   try {
     const { data: response, error } = await resend.emails.send({
-      from: 'Vaulta <onboarding@resend.dev>', // Use Resend's test domain or your verified domain
+      from: 'Keevora <onboarding@resend.dev>', // Use Resend's test domain or your verified domain
       to,
       subject: template.subject,
       html: template.html,

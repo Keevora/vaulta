@@ -4,8 +4,6 @@ import { useState } from "react";
 import { Eye, EyeOff, Shield, CheckCircle, ArrowRight } from "lucide-react";
 import { VaultaLogo } from "../components/VaultaLogo";
 import { supabase } from "../services/supabase";
-import { signup } from "../services/auth";
-import { sendEmail } from "../services/email";
 import { simpleHash } from "../utils/crypto";
 
 const passwordChecks = [
@@ -52,27 +50,25 @@ export function Signup() {
       setLoading(true);
       setError('');
       
-      // Real signup with Supabase
-      const userData = {
-        name: form.fullName,
+      // Real Supabase signup
+      const { data, error } = await supabase.auth.signUp({
         email: form.email,
-        phone: form.phone,
-        password: form.password
-      };
+        password: form.password,
+        options: {
+          data: {
+            name: form.fullName,
+            phone: form.phone
+          }
+        }
+      });
       
-      await signup(userData);
+      if (error) throw error;
       
+      // Simple OTP (localStorage - production: Redis)
       const otpCode = Math.floor(100000 + Math.random() * 900000).toString();
       const otpHash = simpleHash(otpCode);
-      
-      // Store OTP temporarily (in production use Redis)
-      localStorage.setItem('signup_otp', otpHash);
+      localStorage.setItem('signup_otp_' + form.email, otpHash);
       localStorage.setItem('signup_email', form.email);
-      
-      // Send email via Resend
-      await sendEmail(form.email, 'verification', {
-        OTP_CODE: otpCode
-      });
       
       setStep(2);
     } catch (err: any) {
